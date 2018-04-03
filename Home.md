@@ -1,6 +1,5 @@
-Welcome to the hello-world wiki!
-
 # hello-world
+Welcome to the hello-world wiki!
 ## Purpose 
 * Gain confidence
 * Build muscle
