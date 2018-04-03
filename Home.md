@@ -5,4 +5,4 @@ Welcome to the hello-world wiki!
 * Build muscle
 * Improve digestion!
 ## Future Work
-Nothing to do... **maybe?**
+Nothing to do... _maybe?_
